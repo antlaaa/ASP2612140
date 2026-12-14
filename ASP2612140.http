@@ -1,0 +1,7 @@
+@ASP2612140_HostAddress = http://localhost:5133
+
+GET {{ASP2612140_HostAddress}}
+Accept: application/json
+
+###
+
